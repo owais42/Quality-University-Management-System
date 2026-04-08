@@ -1,0 +1,148 @@
+/* ---------- PAGE STYLE ---------- */
+
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Segoe UI', Arial, sans-serif;
+
+    background:url("image/playground.jpg") no-repeat center center/cover;
+    animation:zoomBg 20s infinite alternate;
+}
+
+/* Background animation */
+@keyframes zoomBg{
+    from{
+        background-size:100%;
+    }
+    to{
+        background-size:110%;
+    }
+}
+
+/* ---------- LOGIN FORM ---------- */
+
+form{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:35px;
+    width:320px;
+    border-radius:12px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+
+    animation:fadeIn 1s ease;
+}
+
+/* Form animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ---------- TITLE ---------- */
+
+.title_deg{
+    background:linear-gradient(135deg,#4a90e2,#1c420d);
+    color:white;
+    text-align:center;
+    font-weight:bold;
+    width:350px;
+    padding:12px;
+    font-size:22px;
+    border-radius:8px;
+    margin-bottom:15px;
+    letter-spacing:1px;
+}
+
+/* ---------- INPUT GROUP ---------- */
+
+.input-group,
+.Form_degsin{
+    margin-bottom:18px;
+}
+
+/* Labels */
+
+label{
+    display:block;
+    margin-bottom:6px;
+    font-size:14px;
+    font-weight:600;
+    color:#333;
+}
+
+/* Inputs */
+
+input{
+    width:100%;
+    padding:11px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    font-size:14px;
+
+    transition:all 0.3s ease;
+}
+
+/* Input focus effect */
+
+input:focus{
+    outline:none;
+    border-color:#4a90e2;
+    box-shadow:0 0 6px rgba(74,144,226,0.5);
+    transform:scale(1.02);
+}
+
+/* ---------- BUTTON ---------- */
+
+button{
+    width:100%;
+    padding:12px;
+    background:linear-gradient(135deg,#4a90e2,#1c420d);
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    font-weight:bold;
+
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+/* Hover animation */
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Click animation */
+
+button:active{
+    transform:scale(0.95);
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media(max-width:500px){
+
+    form{
+        width:90%;
+        padding:25px;
+    }
+
+    .title_deg{
+        width:100%;
+        font-size:18px;
+    }
+
+}
